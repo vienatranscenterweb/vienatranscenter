@@ -28,3 +28,4 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+- Landing page (/) renders the original uploaded HTML from src/landing/body.html and runs src/landing/script.js on mount; why: faithful port of the client's static design with its vanilla-JS interactivity.

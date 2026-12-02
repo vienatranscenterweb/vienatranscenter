@@ -7,6 +7,7 @@
  */
 @import "tailwindcss" source(none);
 @source "../src";
+@source inline("bg-[#2b579a] text-white bg-white text-gray-700 text-navy");
 @import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
@@ -28,6 +29,18 @@
  * 1. Add the variable to :root (light value) and .dark (dark value)
  * 2. Register it in @theme inline as --color-<name>: var(--<name>)
  */
+
+@theme {
+  --font-sans: "Open Sans", sans-serif;
+  --font-heading: "Montserrat", sans-serif;
+  --color-navy: #1b3e7c;
+  --color-navy-dark: #142f60;
+  --color-navy-light: #25509c;
+  --color-navy-btn: #1b3e7c;
+  --color-limebrand: #a8c638;
+  --color-limebrand-dark: #93af2c;
+  --color-limebrand-greenbtn: #76b82a;
+}
 
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
@@ -154,3 +167,65 @@
     color: var(--color-foreground);
   }
 }
+
+/* Landing page styles ported from the original design */
+
+        /* Custom styles for speech bubble, subtle patterns, and smooth transitions */
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: #333333;
+        }
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Testimonial Speech Bubble Pointer */
+        .speech-bubble {
+            position: relative;
+            background: #f3f5f8;
+            border: 1px solid #e2e8f0;
+        }
+        .speech-bubble::after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 36px;
+            border-width: 12px 12px 0;
+            border-style: solid;
+            border-color: #f3f5f8 transparent;
+            display: block;
+            width: 0;
+        }
+        .speech-bubble::before {
+            content: '';
+            position: absolute;
+            bottom: -13px;
+            left: 35px;
+            border-width: 13px 13px 0;
+            border-style: solid;
+            border-color: #e2e8f0 transparent;
+            display: block;
+            width: 0;
+        }
+
+        /* Subtle World Map Dot Pattern Overlay */
+        .world-map-overlay {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.25) 1.5px, transparent 1.5px);
+            background-size: 18px 18px;
+        }
+
+        /* Custom Placeholder color for Quick Quote inputs */
+        .quote-input::placeholder {
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 0.825rem;
+        }
+
+        /* Tab Transition */
+        .tab-panel {
+            animation: fadeIn 0.35s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    
