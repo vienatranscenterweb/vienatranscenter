@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect } from "react";
 import bodyHtml from "../landing/body.html?raw";
 import scriptJs from "../landing/script.js?raw";
+import { HomeServiceLinks } from "@/features/service/home-service-links";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -26,5 +27,5 @@ function Index() {
     document.body.appendChild(el);
     return () => el.remove();
   }, []);
-  return <div className="landing" dangerouslySetInnerHTML={{ __html: bodyHtml }} />;
+  return <><div className="landing" dangerouslySetInnerHTML={{ __html: bodyHtml }} /><HomeServiceLinks /></>;
 }

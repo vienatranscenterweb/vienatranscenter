@@ -6,9 +6,9 @@
  *   src/routes/__root.tsx and name the family in a --font-* token in @theme inline below.
  */
 @import "tailwindcss" source(none);
+@import "tw-animate-css";
 @source "../src";
 @source inline("bg-[#2b579a] text-white bg-white text-gray-700 text-navy");
-@import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -40,6 +40,18 @@
   --color-limebrand: #a8c638;
   --color-limebrand-dark: #93af2c;
   --color-limebrand-greenbtn: #76b82a;
+  --color-service-surface: oklch(0.984 0.003 247.858);
+  --color-service-ink: oklch(0.21 0.034 264.665);
+  --color-service-body: oklch(0.446 0.03 256.802);
+  --color-service-muted: oklch(0.551 0.027 264.364);
+  --color-service-rule: oklch(0.928 0.006 264.531);
+  --color-service-paper: oklch(1 0 0);
+  --color-service-side: oklch(0.588 0.158 241.966);
+  --color-service-side-border: oklch(0.746 0.16 232.661 / 70%);
+  --color-service-footer-text: oklch(0.882 0.059 254.128 / 85%);
+  --color-service-footer-rule: oklch(1 0 0 / 15%);
+  --color-service-social: oklch(0.828 0.111 230.318);
+  --color-service-overlay: oklch(0 0 0 / 58%);
 }
 
 @theme inline {
@@ -228,4 +240,18 @@
             from { opacity: 0; transform: translateY(6px); }
             to { opacity: 1; transform: translateY(0); }
         }
+
+.service-page { color: var(--color-service-body); background: var(--color-service-paper); letter-spacing: 0; }
+.service-container { width: 100%; max-width: 1152px; margin-inline: auto; padding-inline: 16px; }
+.service-logo svg { height: 64px; width: auto; }
+.service-cover-overlay { background: var(--color-service-overlay); }
+.service-panel { animation: fadeIn 0.35s ease-in-out; }
+.service-footer { background-color: var(--color-navy); background-image: radial-gradient(var(--color-service-footer-rule) 0.65px, transparent 0.65px); background-size: 20px 20px; }
+.service-tab[data-state="active"] { background: var(--color-navy); color: var(--color-service-paper); border-color: var(--color-navy); }
+.service-footer-logo svg { height: 60px; }
+@media (max-width: 639px) { .service-logo svg { height: 56px; } }
+@media (prefers-reduced-motion: reduce) {
+  .service-panel { animation: none; }
+  .service-page *, .service-page *::before, .service-page *::after { transition-duration: 0s; }
+}
     

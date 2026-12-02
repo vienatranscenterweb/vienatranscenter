@@ -29,3 +29,5 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 - Landing page (/) renders the original uploaded HTML from src/landing/body.html and runs src/landing/script.js on mount; why: faithful port of the client's static design with its vanilla-JS interactivity.
+- The dedicated Service route uses React with uploaded reference copy and asset pointers in src/features/service; why: preserve the reference design while supporting accessible tabs and real route navigation.
+- Homepage Service navigation is replaced with TanStack Link portals after mounting the original HTML; why: retain the static homepage design and scripts without a full rewrite.

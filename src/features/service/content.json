@@ -1,0 +1,58 @@
+{
+  "intro": "VIENA TRANS is acting as a Freight Forwarder, Customs Broker along with the Domestics Movement to throgout Indonesian Provinces and offering our customers and agents a full range of services such as :",
+  "services": [
+    "Custom Brokerage",
+    "Warehousing",
+    "Distribution/Trucking",
+    "Packing",
+    "Insurance",
+    "Consolidation shipments by Air & Ocean",
+    "Direct shipments by Air & Ocean",
+    "Sea Air shipments",
+    "Door to Door Services",
+    "Domestics Distribution",
+    "Project Cargo"
+  ],
+  "warehouseParagraphs": [
+    "We have our affiliate free warehouse of 1500 m3 and Trucking Compony in Tanjung Priok Area and Tanjung Perak Surabaya, which can be one of the means of Logistics Company meaning that customers don't have to find out hardly warehouse and trucking in separate activities.",
+    "Starting from our cargo terminal (Soekarno Hatta International Airport and Tanjung Priok Harbour) we can take care of the traffic from these 2 points of main port, and re- forward critical shipments all over Indonesian, by Domestics Vessel, truck or by attractive airfreight rates."
+  ],
+  "cards": [
+    {
+      "title": "Cargo & Project Cargo",
+      "description": "Consolidation & Direct shipments by Air & Ocean, Sea Air shipments, and specialized Project Cargo handling worldwide.",
+      "alt": "Air & Ocean Cargo",
+      "source": "https://images.unsplash.com/photo-1570710891163-6d3b5c47248b?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "title": "Door To Door Delivery",
+      "description": "Seamless end-to-end Door to Door Services from manufacturer pick-up to final destination across Indonesian provinces.",
+      "alt": "Door To Door Delivery",
+      "source": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "title": "Custom Brokerage & Insurance",
+      "description": "Licensed Customs Broker services, export-import documentation, and comprehensive cargo Insurance protection.",
+      "alt": "Custom Brokerage & Packing",
+      "source": "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "title": "Warehousing",
+      "description": "Affiliate free warehouse of 1,500 m³ in Tanjung Priok Area and Tanjung Perak Surabaya for consolidated storage.",
+      "alt": "Warehousing 1500 m3",
+      "source": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "title": "Distribution / Trucking",
+      "description": "Integrated affiliate Trucking Company and Domestics Distribution by Domestic Vessel, truck, and airfreight.",
+      "alt": "Distribution & Trucking",
+      "source": "https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+      "title": "Packing & Re-Forwarding",
+      "description": "Professional cargo Packing and re-forwarding from Soekarno-Hatta International Airport and Tanjung Priok Harbour.",
+      "alt": "Packing & Terminal Handling",
+      "source": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=700&q=80"
+    }
+  ]
+}
